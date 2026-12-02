@@ -1,4 +1,4 @@
-# Ashruta Acharya
+# Ashruta Acharya Chhiber
 
 Static personal website for an academic/professional job-market year.
 
